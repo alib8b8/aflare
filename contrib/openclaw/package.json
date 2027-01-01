@@ -45,8 +45,8 @@
     "directory": "contrib/openclaw"
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "yaml": "^2.9.1"
